@@ -11,7 +11,7 @@ spec:
   description: Fork maintenance (fork-sync → noop → noop) — repo-carried, three-tier 3a
   source:
     forge: github
-    repo: tibrezus/harmostes-template-fork-maintenance
+    repo: Harmostes/harmostes-template-fork-maintenance
     path: template.yaml
     branch: main
     # HMAC secret for landing webhooks (pushes to THIS repo → the
