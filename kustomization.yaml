@@ -23,6 +23,7 @@ configMapGenerator:
       disableNameSuffixHash: false
     files:
       - scripts/sync-fork.sh
+      - scripts/fork-alert.sh
       - scripts/mapping-mode.sh
       - scripts/conflict-event.sh
       - scripts/derive-release-version.sh
@@ -75,6 +76,7 @@ configMapGenerator:
       disableNameSuffixHash: true   # STATIC — the pool mounts this name (values contract)
     files:
       - scripts/sync-fork.sh
+      - scripts/fork-alert.sh
       - scripts/mapping-mode.sh
       - scripts/conflict-event.sh
       - scripts/derive-release-version.sh
