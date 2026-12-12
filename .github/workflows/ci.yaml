@@ -105,7 +105,7 @@ jobs:
         # without re-copying here fails this repo's CI (the chart's
         # `make test-extensions` role, relocated with the component).
         run: |
-          git clone --depth 1 --branch v${{ env.KERNEL_CHART }} https://github.com/tibrezus/harmostes /tmp/kernel
+          git clone --depth 1 --branch v${{ env.KERNEL_CHART }} https://github.com/Harmostes/harmostes /tmp/kernel
           diff -r /tmp/kernel/extensions/litellm-provider litellm-provider             && echo "extension copy matches the kernel pin ✓"             || { echo "::error::litellm-provider copy has drifted from the kernel pin — re-copy and commit"; exit 1; }
 
   skill-drift:
@@ -136,7 +136,7 @@ jobs:
       - name: checkout the kernel at the pinned tag (public repo; chart/crds is single-sourced)
         uses: actions/checkout@v4
         with:
-          repository: tibrezus/harmostes
+          repository: Harmostes/harmostes
           ref: v${{ env.KERNEL_CHART }}
           path: kernel
       - name: locate the CRDs
